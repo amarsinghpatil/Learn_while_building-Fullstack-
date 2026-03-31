@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input id="input1" type="text" placeholder="First Name" />
+    <input id="input2" type="text" placeholder="Last Name" />
+    <button id="btn">Click Me</button>
+    <textarea id="outputarea"></textarea>
+    <script>
+
+        document.getElementById("btn").addEventListener("click", function(){
+            const firstName = document.getElementById("input1").value;
+            const lastName = document.getElementById("input2").value;
+
+            buildFullName(firstName, lastName, function(fullName){
+                document.getElementById("outputarea").value = fullName;
+            });
+        })
+
+        function buildFullName(firstName, lastName, callback){
+            setTimeout(function(){
+                callback("Full Name: " + firstName + " " + lastName);
+            }, 3000);
+                       
+        }
+
+    </script>
+    
+</body>
+</html>

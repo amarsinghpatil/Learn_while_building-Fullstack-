@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Magic Website</title>
+</head>
+<body>
+
+    <h1> Hello Guy </h1>
+
+    <p> What is Your Name ?</p>
+
+    <input type="text" id="nameinput" placeholder="Enter Your Name">
+    <button id="savebutton" onclick="saveName()"> Save Name </button>
+    <button id="deletebtn" onclick="DeleteName()"> Delete Name </button>
+    
+
+    <h2 id="message"> </h2>
+
+    <script>
+        
+        var savedName = localStorage.getItem("nameKey");
+        
+        if (savedName) {
+            document.getElementById("message").innerText = `Welcome Back! ${savedName}`;
+        }
+
+        function saveName() {
+            var name = document.getElementById("nameinput").value;
+            localStorage.setItem("nameKey", name);
+            document.getElementById("message").innerText = `Welcome! ${name}`;
+        }
+
+        function DeleteName() {
+            localStorage.removeItem("nameKey");
+            document.getElementById("message").innerText = "Name deleted!";
+        }
+
+       
+    </script>
+    
+</body>
+</html>

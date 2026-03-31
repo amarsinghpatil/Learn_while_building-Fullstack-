@@ -1,0 +1,40 @@
+body {
+
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
+    grid-template-areas: 
+    "one one"
+    "two two1"
+    "three three";
+    
+}
+
+header {
+
+    grid-area: one;
+
+}
+
+main {
+
+    grid-area:two;
+
+}
+
+aside{
+
+    grid-area:two1;
+
+}
+
+footer {
+    
+    grid-area: three;
+
+}
+
+body > * {
+
+    border: 5px solid lightblue;
+}

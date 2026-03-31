@@ -1,0 +1,44 @@
+section {
+    display: flex;
+    /* flex-direction:row ;
+   flex-flow: column wrap; */
+    /* flex-flow: row wrap; */
+   flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* height: 90vh; */
+    border: 2px solid black;
+}
+
+.red {
+    order: 0;
+    height:75px ;
+    flex: grow 1;;
+    background-color: red;
+    flex-grow: 1;
+}
+
+.green {
+    order: 1;
+    height: 125px;
+    flex-grow:1 ;
+    background-color: green;
+
+}
+
+.blue {
+    order: 2;
+    height: 100px;
+    flex-grow: 1;
+    background-color: blue;
+}
+
+div {
+    border: 5px solid black;
+    padding: 0.5rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    
+}
